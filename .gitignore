@@ -1,4 +1,5 @@
 .ytenv/
+.videnv/
 __pycache__/
 dist/
 build/
